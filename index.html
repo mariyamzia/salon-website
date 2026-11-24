@@ -4,88 +4,80 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My First Page</title>
+    <title>Velvet &amp; Glow Beauty Salon</title>
 </head>
 
 <body>
-    <!--   Only one h1 per page. -->
-    <h1>This is h1 main Heading.</h1>
-    <h2>This is h2 smaller than h1.</h2>
-    <h3>This is h3 smaller than h2.</h3>
-    <h4>This is h4 smaller than h3.</h4>
-    <h5>This is h5 smaller than h4.</h5>
-    <h6>This is h6 smaller than h5.</h6>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="bussinesscard.html">Home</a></li>
+                <li><a href="#service">Services</a></li>
+                <li><a href="booking.html">Booking</a></li>
+                <li><a href="#time">Opening Hours</a></li>
+                <li><a href="#contact">Contact Us</a></li>
+                
+            </ul>
+        </nav>
+        <img src="Images/logo.jfif" alt="A salon logo" width="100">
 
-    <!--    p, used for paragraphs -->
-    <!--  title attribute is used to show the extra information ,it works when hover -->
-    <p title="This is a paragraph.">Hover it to read the info.</p>
+        <h1>Velvet & Glow Beauty Salon</h1>
 
-    <p translate="yes">TechTeam</p>
+        <p>
+        <p>
+            Step into <strong>Velvet &amp; Glow Beauty Salon</strong>, an exclusive sanctuary of refined beauty, bespoke
+            hair artistry, and advanced skin rejuvenation.
+            Designed for discerning guests who appreciate quiet luxury, our master stylists pair world-class techniques
+            with indulgent care to elevate your natural radiance.
+            Experience timeless elegance and personalized perfection from the moment you arrive.
+        </p>
+        </p>
+        <img src="Images/salon.jfif" alt="Salon interior" width="300">
+    </header>
+    <main>
+        <section id="service">
+            <h2>Our Signature Services</h2>
+            <ul>
+                <li>Precision Haircuts & Styling
+                    <img src="Images/hair.webp" alt="Hair cutting" width="200">
+                </li>
+                <li>Keratin & Hair Spa Treatments
+                    <img src="Images/spa.jfif" alt="Keratin & Hair Spa Treatments" width="200">
+                </li>
+                <li>Bridal & Party Makeup
+                    <img src="Images/bridal.jpg" alt="Bridal & Party Makeup" width="200">
+                </li>
 
-    <!--   Anchor link <a>-->
-    <!--   Opens the link in external browser -->
-    <a href="http://www.google.com" target="_blank">Open Google</a> <br><br>
-    <!--  Opnes the link in parent frame -->
-    <a href="http://www.youtube.com" target="_parent">Open Youtube</a>
+                <li>HydraFacial & Skin Rejuvenation
+                    <img src="Images/hydrafacial.webp" alt="HydraFacial & Skin Rejuvenation" width="200">
+                </li>
+                <li>Manicure, Pedicure & Nail Art
+                    <img src="Images/manicure.jpg" alt="Manicure, Pedicure" width="200"><br>
+                    <img src="Images/nail3.jfif" alt="Nail Art image" width="200">
+                </li>
 
-    <!-- Opens the link in the same window -->
-    <a href="http://www.instagram.com" target="_self">Open instagram</a>
-
-    <!-- <a href="mailto:ziamariyam38@gmail.com" target="_blank" rel="noopener"> -->
-
-    <a href="/files/AIPack.pdf" download="AIPack.pdf">Download Menu</a>
-
-    <!--   Images -->
-
-    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJyJ3xKJJj3oiG_AUbv4_t3AVYAySMCAHBe3_5a-b0Kg&s=10"
-        alt="This is pasta image" style="max-width: 100%; height: auto;">
-
-    <!-- Lists   -->
-
-    <ul>
-        <li>Mariyam</li>
-        <li>Noor</li>
-        <li>Iqra</li>
-    </ul>
-    <ol type="1" start="3" reversed>
-        <li>Mariyam</li>
-        <li value="10">Noor</li>
-        <li>Iqra</li>
-    </ol>
-
-    <ul>
-        <li>Pasta Ingredients
-            <ol>
-                <li>200g spaghetti</li>
-                <li>2 cloves garlic</li>
-            </ol>
-        </li>
-        <li>Toppings</li>
-    </ul>
-  <!--    <strong> / <em> -->
-
-    <p><strong>Warning:</strong>Do not touch!</p>
-    <p>I never said <strong><em>she</em></strong> stole my money.</p>
-
-    <p>she is <b>no more</p>
-        <p>she is <i>no more</i></p>
-<!--   mark is for highlighting the word -->
-        <p>Search results for <mark>pasta</mark></p>
-        <p><small>© All rights are reserved.</small></p>
-
-        <p>Price: <del>$50</del> <ins>$35</ins></p>
-        <p>Price: <del>$50</del> <ins>$7434</ins></p>
-
-        <p><s>Not available!</s>All sold out</p>
-        <p><s>Tickets are available at the door.</s> Sold out!</p>
-
-        <!--   For writing chemical formulas -->
-          <p>Water is H<sub>2</sub>O.</p>
-          <p>Sulfuric acid is H<sub>2</sub>SO<sub>4</sub></p>
-         <p>E =mc <sup>2</sup></p>
-
-
-
+            </ul>
+        </section>
+        <section id="time">
+            <h2>Opening Hours</h2>
+            <p>Monday - Saturday: 10:00 AM - 8:00 PM</p>
+            <p>Sunday: Closed</p>
+        </section>
+        <section id="contact">
+            <h2>Contact &amp; Location</h2>
+            <address>
+                <strong>Phone:</strong> <a href="tel:+923001234567">+92 300 1234567</a><br>
+                <strong>Email:</strong> <a href="mailto:hello@example.com">hello@example.com</a><br>
+                <strong>Instagram:</strong> <a href="https://instagram.com" target="_blank"
+                    rel="noopener">@velvetandglow</a><br>
+                <strong>Address:</strong> Shop 14, Canal Road, Faisalabad
+            </address>
+        </section>
+    </main>
+    <footer>
+        <h2>Book Your <em><mark>Appointment</mark></em> Today</h2>
+        <a href="https://wa.me/923001234567">Book on WhatsApp</a>
+    </footer>
 </body>
 
 </html>
