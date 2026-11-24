@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Book an Appointment – Velvet &amp; Glow"</title>
+    <title>Book an Appointment – Velvet &amp; Glow</title>
 </head>
 
 <body>
@@ -23,40 +23,48 @@
     </header>
     <main>
         <form action="#" method="post">
-            <label for="full-name">Full Name:</label>
-            <input type="text" id="full-name" name="name" autocomplete="name" minlength="2" maxlength="60" required
-                placeholder="Enter name here...">
-            <label for="mobile">Mobile Number:</label>
-            <input type="tel" id="mobile" name="mobile" required autocomplete="tel" pattern="03[0-9]{9}"
-                title="11 digits, starting with 03 (e.g. 03001234567)" placeholder="Enter mobile number here...">
-            <label for="email">Email:</label>
-            <input type="email" name="email" id="email" placeholder="example@gmail.com">
-            <label for="service">Services:</label>
-            <select name="service" id="service" required>
-                <option value="">Choose a service:</option>
-                <option value="Haircut">Haircuts & Styling</option>
-                <option value="hair-spa">Keratin & Hair Spa</option>
-                <option value="makeup">Bridal & Party Makeup</option>
-                <option value="facial">HydraFacial & Skin Rejuvenation</option>
-                <option value="mani-padi-nail">Manicure, Pedicure & Nail Art</option>
-            </select>
-            <label for="appt-date">Appointment Date:</label>
-            <input type="date" id="appt-date" name="appt_date" min="2026-11-22">
+            <p> <label for="full-name">Full Name:</label>
+                <input type="text" id="full-name" name="full-name" autocomplete="name" minlength="2" maxlength="60"
+                    required placeholder="Enter name here...">
+            </p>
+            <p> <label for="mobile">Mobile Number:</label>
+                <input type="tel" id="mobile" name="mobile" required autocomplete="tel" pattern="03[0-9]{9}"
+                    title="11 digits, starting with 03 (e.g. 03001234567)" placeholder="Enter mobile number here...">
+            </p>
+            <p> <label for="email">Email:</label>
+                <input type="email" name="email" id="email" placeholder="example@gmail.com">
+            </p>
+            <p>
+                <label for="service">Services:</label>
+                <select name="service" id="service" required>
+                    <option value="">Choose a service:</option>
+                    <option value="haircut">Haircuts &amp; Styling</option>
+                    <option value="hair-spa">Keratin &amp; Hair Spa</option>
+                    <option value="makeup">Bridal &amp; Party Makeup</option>
+                    <option value="facial">HydraFacial &amp; Skin Rejuvenation</option>
+                    <option value="mani-padi-nail">Manicure, Pedicure &amp; Nail Art</option>
+                </select>
+            </p>
+            <p> <label for="appt-date">Appointment Date:</label>
+                <input type="date" id="appt-date" name="appt_date" required>
+            </p>
             <fieldset>
                 <legend>Preferred time:</legend>
-                <input type="radio" name="time" id="morning" value="morning" required>
+                <input type="radio" name="time-slot" id="morning" value="morning" required>
                 <label for="morning">Morning</label>
-                <input type="radio" name="time" id="after-noon" value="after-noon" required>
+                <input type="radio" name="time-slot" id="after-noon" value="after-noon" required>
                 <label for="after-noon">Afternoon</label>
-                <input type="radio" name="time" id="evening" value="evening" required>
+                <input type="radio" name="time-slot" id="evening" value="evening" required>
                 <label for="evening">Evening</label>
 
             </fieldset>
             <label for="notes">Notes:</label>
             <textarea name="notes" id="notes" rows="5" maxlength="300"></textarea>
-            <input type="checkbox" name="box" id="box" required>
-            <label for="box">I agree to be contacted by WhatsApp or phone to confirm.</label>
+            <p> <input type="checkbox" name="box" id="box" required>
+                <label for="box">I agree to be contacted by WhatsApp or phone to confirm.</label>
+            </p>
             <button type="submit">Request appointment</button>
+
 
         </form>
     </main>
