@@ -17,3 +17,6 @@ salon-website/
 ├── Images/
 └── .gitignore
 ```
+##Footer
+
+Demo project for a fictional business.
