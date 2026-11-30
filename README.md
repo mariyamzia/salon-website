@@ -17,6 +17,12 @@ salon-website/
 ├── Images/
 └── .gitignore
 ```
-##Footer
+---
 
-Demo project for a fictional business.
+## Author & Contact
+
+Created by **Mariyam Zia**
+- Github: [@mariyamzia](https://github.com/mariyamzia)
+- Live site: [Velvet & Glow Beauty Salon](mariyamzia.github.io/salon-website/)
+
+  *Demo project for a fictional business.* &copy; 2026 Velvet & Glow Beauty Salon.
