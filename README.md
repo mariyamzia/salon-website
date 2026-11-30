@@ -2,7 +2,7 @@
 
 A multi-page beauty salon website built with clean, accessible semantic HTML5.
 
-🌐 **Live Site:** [View Velvet & Glow Online]((https://mariyamzia.github.io/salon-website/))
+🌐 **Live Site:** [View Velvet & Glow Online](https://mariyamzia.github.io/salon-website/)
 
 ## Features
 - **Home Page (`index.html`):** Showcases signature salon services, brand highlights, and smooth section navigation.
