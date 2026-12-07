@@ -1,0 +1,418 @@
+:root {
+    --bg-main: #faf7f2;
+    /* 1. Warm Cream (Page background) */
+    --bg-surface: #ffffff;
+    /* 2. Pure White (Cards & booking form) */
+    --text-main: #231b18;
+    /* 3. Deep Espresso (All headings, body text & borders) */
+    --primary: #8a5a00;
+    /* 4. Rich Bronze-Gold (Buttons, links & accents) */
+    --whatsapp-green: #25d366;
+    /* Classic WhatsApp button color */
+    /* Font Pairing (2 fonts) */
+    /* pastal grey for main header  */
+    --pastel-grey-header: #e0ac8e;
+    --font-heading: "Cormorant Garamond", Georgia, serif;
+    --font-body: "Plus Jakarta Sans", system-ui, sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 15px;
+}
+
+body {
+    line-height: 1.6;
+    background-color: var(--bg-main);
+}
+
+h2 {
+    color: var(--text-main);
+    font-family: var(--font-heading);
+    font-weight: bolder;
+    font-size: 3rem;
+}
+
+p,
+li,
+a {
+    font-family: var(--font-body);
+}
+
+ul li {
+    list-style: none;
+    display: inline-block;
+
+}
+
+ul li a {
+    text-decoration: none;
+    color: var(--text-main);
+}
+
+ul li a:hover {
+    color: var(--primary);
+}
+
+ul li a:focus-visible {
+    color: var(--primary);
+    outline: 2px var(--primary);
+    outline-offset: 3px;
+}
+
+button {
+    border: none;
+    color: var(--bg-surface);
+    background-color: var(--primary);
+    padding: 0.75rem 1.5rem;
+    border-radius: 999px;
+    font-family: var(--font-body);
+}
+
+button:hover {
+    color: var(--bg-main);
+    background-color: var(--text-main);
+}
+
+.book-btn {
+    display: inline-block;
+    text-decoration: none;
+    padding: 0.75rem 1.5rem;
+    color: var(--bg-surface);
+    background-color: var(--primary);
+    margin-top: 1rem;
+    border-radius: 10px;
+}
+
+.book-btn:hover {
+    background-color: var(--bg-main);
+    color: var(--primary);
+}
+
+.whatsapp {
+    display: inline-block;
+    text-decoration: none;
+    padding: 0.75rem 1.5rem;
+    color: var(--text-main);
+    background-color: var(--whatsapp-green);
+    margin-top: 1rem;
+    border-radius: 15px;
+}
+
+.whatsapp:hover {
+    color: #075407;
+}
+
+form label {
+    display: block;
+    margin-bottom: 0.35rem;
+    font-family: var(--font-body);
+    font-weight: 500;
+}
+
+input[type="radio"]+label,
+input[type="checkbox"]+label {
+    display: inline;
+    font-weight: 400;
+}
+
+input[type="text"],
+input[type="tel"],
+input[type="email"],
+select,
+input[type="date"],
+textarea,
+fieldset {
+    width: 100%;
+    max-width: 28rem;
+    box-sizing: border-box;
+    padding: 0.65rem;
+    background-color: var(--bg-surface);
+    border: 1px solid var(--text-main);
+    border-radius: 6px;
+    font-family: inherit;
+}
+
+input[type="text"]:focus-visible,
+input[type="tel"]:focus-visible,
+input[type="email"]:focus-visible,
+select:focus-visible,
+input[type="date"]:focus-visible,
+textarea:focus-visible,
+input[type="radio"]:focus-visible,
+input[type="checkbox"]:focus-visible {
+    outline: 1px solid var(--primary);
+    outline-offset: 0;
+    border-color: var(--primary);
+}
+
+legend {
+    font-family: var(--font-body);
+    font-weight: 500;
+}
+
+.accent-word {
+    color: var(--primary);
+}
+
+.main-content {
+    padding: 0 1.5rem;
+    max-width: 60rem;
+    margin: 0 auto;
+}
+
+.main-heading {
+    padding: 0 1.5rem;
+    max-width: 60rem;
+    margin: 0 auto;
+}
+
+header {
+    width: 100%;
+    max-width: none;
+    padding: 0;
+    margin: 0;
+}
+
+.top-bar {
+    position: sticky;
+    top: 0;
+    /* Pins the navbar to the very top edge */
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+}
+
+.nav-list {
+    display: flex;
+    gap: 1.5rem;
+    margin: 0;
+    padding: 0;
+}
+
+.brand {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.nav-list li a {
+    position: relative;
+    padding: 0.35rem 0;
+}
+
+/* 2. Create the faint line (starts at width: 0) */
+.nav-list li a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 1.6px;
+    background-color: var(--primary);
+    /* Or use rgba(35, 27, 24, 0.35) for a super faint espresso line */
+    transition: width 0.25s ease;
+}
+
+/* 3. Expand the line to 100% width on hover */
+.nav-list li a:hover::after {
+    width: 100%;
+}
+
+#hero-para1 {
+    margin: 0.1rem 0 0 0;
+    font-family: var(--font-heading);
+    font-weight: 700;
+}
+
+.hero-banner {
+    background-color: var(--pastel-grey-header);
+    border-radius: 16px;
+    display: flex;
+    justify-content: space-between;
+    overflow: hidden;
+    padding: 0 3rem;
+    align-items: center;
+    height: 450px;
+}
+
+.hero-title {
+    display: flex;
+    flex-direction: column;
+}
+
+.hero-btn {
+    text-decoration: none;
+    color: var(--text-main);
+    background-color: var(--bg-surface);
+    padding: 1.1rem;
+    border-radius: 999px;
+    font-size: 1rem;
+}
+
+.hero-btn:hover {
+    background-color: var(--text-main);
+    color: var(--bg-main);
+}
+
+.hero-text {
+    margin-left: 15rem;
+    margin-bottom: 2rem;
+    padding: 2.5rem 0;
+    line-height: 1.2;
+}
+
+.hero-text h1 {
+    font-size: 3.7rem;
+    font-family: var(--font-heading);
+}
+
+.hero-img {
+    display: block;
+    /* Removes invisible gap under the image */
+    align-self: flex-end;
+    /* Pins her shoulders flush to the bottom edge */
+    height: 530px;
+    /* Slightly shorter than 450px so she has breathing room at top */
+    width: auto;
+    /* Prevents the image from ever getting too wide */
+    object-fit: contain;
+    max-width: none;
+    margin-right: 15rem;
+}
+
+#about {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 5rem;
+}
+
+#about p {
+    max-width: 60ch;
+    margin-right: 10rem;
+}
+
+#about h2 {
+    margin-left: 9rem;
+}
+
+#service {
+    max-width: 1100px;
+    margin: 4rem auto;
+    padding: 0 1.5rem;
+}
+
+#service h2 {
+    text-align: center;
+    margin-bottom: 2.5rem;
+}
+
+#service-li {
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.75rem;
+}
+
+/* 2. Individual Service Card */
+.service-card {
+    background-color: var(--bg-surface);
+    border: 1px solid rgba(35, 27, 24, 0.15);
+    border-radius: 14px;
+    padding: 1rem;
+    width: 300px;
+    text-align: center;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+/* Subtle luxury lift on hover */
+.service-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 24px rgba(35, 27, 24, 0.08);
+}
+
+/* 3. Card Image: uniform height so all 5 cards align evenly */
+.service-card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    /* Crops photos cleanly without stretching faces/hands */
+    border-radius: 10px;
+    display: block;
+    margin-bottom: 1rem;
+}
+
+/* 4. Card Title */
+.service-card h3 {
+    font-family: var(--font-heading);
+    font-size: 1.35rem;
+    color: var(--text-main);
+    margin: 0.25rem 0 0.5rem 0;
+}
+
+#time {
+    margin-left: 10rem;
+}
+
+#contact {
+    flex: 1 1 340px;
+    background-color: var(--pastel-grey-header);
+    border-radius: 16px;
+    padding: 2.25rem;
+    margin-top: 3rem;
+}
+
+/* Clean up <address> default italics & link contrast */
+#contact address {
+    font-style: normal;
+    line-height: 1.8;
+}
+
+#contact address p {
+    margin: 0.4rem 0;
+}
+
+#contact a {
+    color: var(--text-main);
+    text-decoration: none;
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+#contact a:hover {
+    opacity: 0.75;
+}
+
+#contact h2,
+address {
+    margin-left: 8rem;
+}
+
+footer {
+    background-color: var(--text-main);
+    color: var(--bg-main);
+    padding: 3rem 1.5rem;
+    text-align: center;
+    margin-top: 4rem;
+    border-radius: 16px;
+}
+
+footer h2,
+footer p {
+    color: var(--bg-main);
+}
