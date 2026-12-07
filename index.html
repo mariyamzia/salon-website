@@ -5,57 +5,95 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Velvet &amp; Glow Beauty Salon</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- This is for headings -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&display=swap"
+        rel="stylesheet">
+    <!-- This is for body -->
+
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
-    <header>
-        <nav>
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="#service">Services</a></li>
-                <li><a href="booking.html">Booking</a></li>
-                <li><a href="#time">Opening Hours</a></li>
-                <li><a href="#contact">Contact Us</a></li>
-                
-            </ul>
-        </nav>
-        <img src="Images/logo.jpg" alt="A salon logo" width="100">
+    <header id="hero">
+        <div class="top-bar">
+            <div class="brand">
+                <img id="logo" src="Images/logo1.png" alt="A salon logo" width="100">
+                <p id="hero-para1">Velvet &amp; Glow</p>
+            </div>
+            <nav class="hero-nav">
+                <ul class="nav-list">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="#service">Services</a></li>
+                    <li><a href="booking.html">Booking</a></li>
+                    <li><a href="#time">Opening Hours</a></li>
+                    <li><a href="#contact">Contact Us</a></li>
 
-        <h1>Velvet &amp; Glow Beauty Salon</h1>
+                </ul>
+            </nav>
+        </div>
+        <div class="hero-banner">
+            <div class="hero-text">
+                <p id="hero-para2">Velvet &amp; Glow Beauty Salon</p>
+                <h1 class="hero-title">
+                    Beauty that
+                    <span class="highlight">Reflects you</span>
+                </h1>
+                <a href="booking.html" class="hero-btn">Book Session</a>
+            </div>
 
-        <p>
-            Step into <strong>Velvet &amp; Glow Beauty Salon</strong>, an exclusive sanctuary of refined beauty, bespoke
-            hair artistry, and advanced skin rejuvenation.
-            Designed for discerning guests who appreciate quiet luxury, our master stylists pair world-class techniques
-            with indulgent care to elevate your natural radiance.
-            Experience timeless elegance and personalized perfection from the moment you arrive.
-        </p>
-        <img src="Images/salon.jpg" alt="Salon interior" width="300">
+            <img class="hero-img" src="Images/main.png" alt="Model" width="300">
+        </div>
     </header>
     <main>
+        <section id="about">
+            <h2 class="main-title">
+                Your Beauty<br>
+                Our <span class="accent-word">Passion</span>
+            </h2>
+
+
+            <p>
+                Step into <strong>Velvet &amp; Glow Beauty Salon</strong>, an exclusive sanctuary of refined beauty,
+                bespoke
+                hair artistry, and advanced skin rejuvenation.
+                Designed for discerning guests who appreciate quiet luxury, our master stylists pair world-class
+                techniques
+                with indulgent care to elevate your natural radiance.
+                Experience timeless elegance and personalized perfection from the moment you arrive.
+            </p>
+        </section>
         <section id="service">
             <h2>Our Signature Services</h2>
-            <ul>
-                <li>Precision Haircuts &amp; Styling
-                    <img src="Images/hair.jpg" alt="Hair cutting" width="200">
+            <ul id="service-li">
+                <li class="service-card">
+                    <img src="Images/hair.jpg" alt="Hair cutting">
+                    <h3>Precision Haircuts &amp; Styling</h3>
                 </li>
-                <li>Keratin &amp; Hair Spa Treatments
-                    <img src="Images/spa.jpg" alt="Keratin &amp; Hair Spa Treatments" width="200">
+                <li class="service-card">
+                    <img src="Images/spa.jpg" alt="Keratin &amp; Hair Spa Treatments">
+                    <h3>Keratin &amp; Hair Spa Treatments</h3>
                 </li>
-                <li>Bridal &amp; Party Makeup
-                    <img src="Images/bridal.jpg" alt="Bridal &amp; Party Makeup" width="200">
+                <li class="service-card">
+                    <img src="Images/bridal.jpg" alt="Bridal &amp; Party Makeup">
+                    <h3>Bridal &amp; Party Makeup</h3>
                 </li>
-
-                <li>HydraFacial &amp; Skin Rejuvenation
-                    <img src="Images/hydrafacial.jpg" alt="HydraFacial &amp; Skin Rejuvenation" width="200">
+                <li class="service-card">
+                    <img src="Images/hydrafacial.jpg" alt="HydraFacial &amp; Skin Rejuvenation">
+                    <h3>HydraFacial &amp; Skin Rejuvenation</h3>
                 </li>
-                <li>Manicure, Pedicure &amp; Nail Art
-                    <img src="Images/manicure.jpg" alt="Manicure, Pedicure" width="200">
-                    <img src="Images/nail3.jpg" alt="Nail Art" width="200">
+                <li class="service-card">
+                    <img src="Images/manicure.jpg" alt="Manicure, Pedicure">
+                    <h3>Manicure, Pedicure &amp; Nail Art</h3>
                 </li>
-
             </ul>
         </section>
+
         <section id="time">
             <h2>Opening Hours</h2>
             <p>Monday - Saturday: 10:00 AM - 8:00 PM</p>
@@ -64,17 +102,19 @@
         <section id="contact">
             <h2>Contact &amp; Location</h2>
             <address>
-                <strong>Phone:</strong> <a href="tel:+923001234567">+92 300 1234567</a><br>
-                <strong>Email:</strong> <a href="mailto:hello@example.com">hello@example.com</a><br>
-                <strong>Instagram:</strong> <a href="https://instagram.com" target="_blank"
-                    rel="noopener">@velvetandglow</a><br>
-                <strong>Address:</strong> Shop 14, Canal Road, Faisalabad
+                <p><strong>Phone:</strong> <a href="tel:+923001234567">+92 300 1234567</a></p>
+                <p><strong>Email:</strong> <a href="mailto:hello@example.com">ziamariyam38@gmail.com</a></p>
+                <p><strong>Instagram:</strong> <a href="https://instagram.com" target="_blank"
+                        rel="noopener">@velvetandglow</a></p>
+                <p><strong>Address:</strong> Shop 14, Canal Road, Faisalabad</p>
             </address>
         </section>
     </main>
     <footer>
-        <h2>Book Your <em><mark>Appointment</mark></em> Today</h2>
-        <a href="booking.html">Book Online</a>
+        <h2>Ready to feel beautiful?</h2>
+        <p>Book your appoinment today and let us pamper you.</p>
+        <a href="booking.html" class="book-btn">Book Appointment</a>
+
     </footer>
 </body>
 
